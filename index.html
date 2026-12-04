@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="クウガ写真研究所の撮影料金、ロケ地、撮影準備、納品と予約の案内。">
   <title>撮影データバンク | クウガ写真研究所</title>
-  <link rel="stylesheet" href="./style.css?v=2">
+  <link rel="stylesheet" href="./style.css?v=3">
   <script src="./site.js" defer></script>
 </head>
 <body>
@@ -21,7 +21,17 @@
         <h1><span>撮影データバンク</span><strong lang="en">PHOTO<br>DATA BANK</strong></h1>
         <p class="intro">福岡・佐賀を中心とした出張撮影の料金、ロケ地、撮影前の準備をご案内します。</p>
       </div>
-      <div class="hero-visual"><img class="hero-photo" src="./assets/hero-round-moon.jpg" alt="" width="1530" height="1916" fetchpriority="high"></div>
+      <div class="hero-visual">
+        <img class="hero-photo" src="./assets/hero-round-moon.jpg" alt="" width="1530" height="1916" fetchpriority="high">
+        <picture class="pixel-glitter pixel-glitter-top">
+          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/glitter.png">
+          <img src="./assets/glitter.gif" alt="" width="112" height="84">
+        </picture>
+        <picture class="pixel-glitter pixel-glitter-bottom">
+          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/glitter.png">
+          <img src="./assets/glitter.gif" alt="" width="84" height="63">
+        </picture>
+      </div>
     </div>
     <nav class="page-index" aria-label="ページ内メニュー">
       <a href="#rates">料金・プラン</a>
