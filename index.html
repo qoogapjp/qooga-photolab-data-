@@ -5,20 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="クウガ写真研究所の撮影料金、ロケ地、撮影準備、納品と予約の案内。">
   <title>撮影データバンク | クウガ写真研究所</title>
-  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./style.css?v=2">
   <script src="./site.js" defer></script>
 </head>
 <body>
   <header>
     <div class="wrap header-inner">
-      <a class="brand" href="https://qooga-photolab.jp/">クウガ写真研究所</a>
+      <a class="brand" href="https://qooga-photolab.jp/"><img src="./assets/qooga-wordmark.png" alt="クウガ写真研究所" width="150" height="36"></a>
       <a class="file-link" href="./data.json">データ（JSON）</a>
     </div>
   </header>
   <main class="wrap">
-    <h1>撮影データバンク</h1>
-    <p class="intro">福岡・佐賀を中心とした出張撮影の料金、ロケ地、撮影前の準備をご案内します。</p>
-    <nav aria-label="ページ内メニュー">
+    <div class="hero">
+      <div class="hero-copy">
+        <h1><span>撮影データバンク</span><strong lang="en">PHOTO<br>DATA BANK</strong></h1>
+        <p class="intro">福岡・佐賀を中心とした出張撮影の料金、ロケ地、撮影前の準備をご案内します。</p>
+      </div>
+      <div class="hero-visual"><img class="hero-photo" src="./assets/hero-round-moon.jpg" alt="" width="1530" height="1916" fetchpriority="high"></div>
+    </div>
+    <nav class="page-index" aria-label="ページ内メニュー">
       <a href="#rates">料金・プラン</a>
       <a href="#travel">出張エリア</a>
       <a href="#locations">ロケ地</a>
@@ -27,7 +32,13 @@
     <p id="status" role="status">撮影情報を読み込んでいます。</p>
     <div id="content" hidden>
       <section id="rates">
-        <h2>撮影料金・プラン</h2>
+        <h2 class="section-title">
+          <span>出張撮影プラン<picture class="pixel-icon">
+            <source media="(prefers-reduced-motion: reduce)" srcset="./assets/camera.png">
+            <img src="./assets/camera.gif" alt="" width="30" height="30" loading="lazy">
+          </picture></span>
+          <strong lang="en">PHOTO PLAN</strong>
+        </h2>
         <p>基本料金は税込です。</p>
         <div class="table-shell" tabindex="0" role="region" aria-label="撮影料金表">
           <table>
@@ -41,18 +52,36 @@
         </div>
       </section>
       <section id="travel">
-        <h2>出張エリア</h2>
+        <h2 class="section-title">
+          <span>出張エリア<picture class="pixel-icon">
+            <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pin.png">
+            <img src="./assets/pin.gif" alt="" width="30" height="30" loading="lazy">
+          </picture></span>
+          <strong lang="en">TRAVEL AREA</strong>
+        </h2>
         <dl id="travel-list" class="grid"></dl>
         <p id="location-costs"></p>
       </section>
       <section id="locations">
-        <h2>ウェディングのロケ地</h2>
+        <h2 class="section-title">
+          <span>ウェディングのロケ地<picture class="pixel-icon">
+            <source media="(prefers-reduced-motion: reduce)" srcset="./assets/landscape.png">
+            <img src="./assets/landscape.gif" alt="" width="30" height="30" loading="lazy">
+          </picture></span>
+          <strong lang="en">LOCATIONS</strong>
+        </h2>
         <dl id="location-list" class="grid"></dl>
         <h3 class="subheading">撮影コーディネート・準備</h3>
         <dl id="coordination" class="grid"></dl>
       </section>
       <section id="booking">
-        <h2>納品・予約</h2>
+        <h2 class="section-title">
+          <span>納品と撮影のご予約<picture class="pixel-icon">
+            <source media="(prefers-reduced-motion: reduce)" srcset="./assets/letter.png">
+            <img src="./assets/letter.gif" alt="" width="30" height="30" loading="lazy">
+          </picture></span>
+          <strong lang="en">SCHEDULE &amp; BOOKING</strong>
+        </h2>
         <div class="grid">
           <div><h3>納品</h3><p id="delivery"></p></div>
           <div><h3>予約</h3><p id="booking-text"></p><a id="booking-link" class="button">撮影のご相談・お申し込み</a></div>
