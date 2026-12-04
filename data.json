@@ -1,0 +1,332 @@
+{
+  "currency": "JPY",
+  "tax_included": true,
+  "plans": [
+    {
+      "name": "ニューボーンフォト",
+      "price": 35000,
+      "duration": "2〜3時間",
+      "photos": "50〜100枚",
+      "special_edits": 5,
+      "usb": false,
+      "url": "https://qooga-photolab.jp/?view=plans#rates"
+    },
+    {
+      "name": "お宮参り",
+      "price": 20000,
+      "duration": "1時間",
+      "photos": "75〜200枚",
+      "special_edits": null,
+      "usb": false,
+      "url": "https://qooga-photolab.jp/?view=plans#rates"
+    },
+    {
+      "name": "1歳記念",
+      "price": 20000,
+      "duration": "1〜1.5時間",
+      "photos": "75〜200枚",
+      "special_edits": null,
+      "usb": false,
+      "url": "https://qooga-photolab.jp/?view=plans#rates"
+    },
+    {
+      "name": "家族写真",
+      "price": 20000,
+      "duration": "1〜1.5時間",
+      "photos": "75〜200枚",
+      "special_edits": null,
+      "usb": false,
+      "url": "https://qooga-photolab.jp/?view=plans#rates"
+    },
+    {
+      "name": "七五三",
+      "price": 20000,
+      "duration": "1〜1.5時間",
+      "photos": "75〜200枚",
+      "special_edits": null,
+      "usb": false,
+      "url": "https://qooga-photolab.jp/?view=plans#rates"
+    },
+    {
+      "name": "マタニティフォト",
+      "price": 12000,
+      "duration": "30分〜1時間",
+      "photos": "30〜50枚",
+      "special_edits": null,
+      "usb": false,
+      "url": "https://qooga-photolab.jp/?view=plans#rates"
+    },
+    {
+      "name": "入学記念（ランドセル・制服）",
+      "price": 20000,
+      "duration": "1〜1.5時間",
+      "photos": "75〜200枚",
+      "special_edits": null,
+      "usb": false,
+      "url": "https://qooga-photolab.jp/?view=plans#rates"
+    },
+    {
+      "name": "成人式前撮り",
+      "price": 20000,
+      "duration": "1〜1.5時間",
+      "photos": "75〜200枚",
+      "special_edits": null,
+      "usb": false,
+      "url": "https://qooga-photolab.jp/?view=plans#rates"
+    },
+    {
+      "name": "エンゲージメントフォト",
+      "price": 20000,
+      "duration": "1〜1.5時間",
+      "photos": "75〜200枚",
+      "special_edits": null,
+      "usb": false,
+      "url": "https://qooga-photolab.jp/?view=plans#rates"
+    },
+    {
+      "name": "入籍記念フォト",
+      "price": 20000,
+      "duration": "1〜1.5時間",
+      "photos": "75〜200枚",
+      "special_edits": null,
+      "usb": false,
+      "url": "https://qooga-photolab.jp/?view=plans#rates"
+    },
+    {
+      "name": "ウェディングフォト前撮り・後撮り",
+      "price": 35000,
+      "duration": "2〜3時間",
+      "photos": "200〜300枚",
+      "special_edits": 10,
+      "usb": false,
+      "url": "https://qooga-photolab.jp/?view=wedding"
+    },
+    {
+      "name": "福岡旅行フォト",
+      "price": null,
+      "duration": null,
+      "photos": null,
+      "special_edits": null,
+      "usb": false,
+      "url": "https://qooga-photolab.jp/?view=fukuoka-trip&lang=ja"
+    },
+    {
+      "name": "ペットは家族フォト",
+      "price": 20000,
+      "duration": "1〜1.5時間",
+      "photos": "75〜200枚",
+      "special_edits": null,
+      "usb": false,
+      "url": "https://qooga-photolab.jp/?view=plans#rates"
+    },
+    {
+      "name": "ファミリーウェディング後撮り",
+      "price": 35000,
+      "duration": "2〜3時間",
+      "photos": "200〜300枚",
+      "special_edits": null,
+      "usb": false,
+      "url": "https://qooga-photolab.jp/?view=plans#rates"
+    },
+    {
+      "name": "長寿祝撮影",
+      "price": 20000,
+      "duration": "1〜1.5時間",
+      "photos": "75〜200枚",
+      "special_edits": 2,
+      "usb": false,
+      "url": "https://qooga-photolab.jp/?view=plans#rates"
+    },
+    {
+      "name": "シニアプロフィール撮影（60歳以上）",
+      "price": 12000,
+      "duration": "30分〜1時間",
+      "photos": "15〜30枚",
+      "special_edits": null,
+      "usb": false,
+      "url": "https://qooga-photolab.jp/?view=plans#rates"
+    },
+    {
+      "name": "婚礼撮影・挙式単体",
+      "price": 50000,
+      "duration": "1時間",
+      "photos": "150〜300枚",
+      "special_edits": null,
+      "usb": true,
+      "url": "https://qooga-photolab.jp/?view=plans#rates"
+    },
+    {
+      "name": "婚礼撮影・結婚式単体",
+      "price": 90000,
+      "duration": "式次第に合わせて前後",
+      "photos": "500〜1,000枚",
+      "special_edits": null,
+      "usb": true,
+      "url": "https://qooga-photolab.jp/?view=plans#rates"
+    },
+    {
+      "name": "婚礼撮影・挙式＋結婚式",
+      "price": 130000,
+      "duration": "式次第に合わせて前後",
+      "photos": "500〜1,000枚",
+      "special_edits": null,
+      "usb": true,
+      "url": "https://qooga-photolab.jp/?view=plans#rates"
+    },
+    {
+      "name": "婚礼撮影・二次会",
+      "price": 30000,
+      "duration": "〜3時間",
+      "photos": "200〜500枚",
+      "special_edits": null,
+      "usb": true,
+      "url": "https://qooga-photolab.jp/?view=plans#rates"
+    },
+    {
+      "name": "イベント撮影",
+      "price": 50000,
+      "duration": "要相談",
+      "photos": "200〜1,000枚",
+      "special_edits": null,
+      "usb": false,
+      "url": "https://qooga-photolab.jp/?view=plans#rates"
+    }
+  ],
+  "surcharges": {
+    "weekend_holiday": 5000,
+    "high_season": {
+      "year": 2027,
+      "periods": [
+        {
+          "from": "2027-04-29",
+          "through": "2027-05-06"
+        },
+        {
+          "from": "2027-09-20",
+          "through": "2027-12-15"
+        }
+      ],
+      "weekday_addition": 3000,
+      "weekend_holiday_addition": 5000,
+      "weekend_holiday_total": 10000
+    },
+    "location_costs": "施設や条件によって、撮影許可料・入場料・駐車場代などの実費がかかる場合があります。"
+  },
+  "travel": [
+    {
+      "minimum_fee": 0,
+      "variable": false,
+      "areas": "福岡市・佐賀市・小郡市・宇美町・太宰府市・筑紫野市・鳥栖市・三井郡・うきは市・三養基郡・久留米市・朝倉郡・朝倉市・大野城市・春日市・那珂川市・日田市・八女市周辺"
+    },
+    {
+      "minimum_fee": 4000,
+      "variable": false,
+      "areas": "飯塚市・宗像市・みやま市など"
+    },
+    {
+      "minimum_fee": 5000,
+      "variable": true,
+      "areas": "糸島市・北九州市周辺・大牟田市・阿蘇・北熊本・熊本市・大村市・嬉野市・湯布院周辺。場所により異なります。"
+    }
+  ],
+  "options": [
+    {
+      "name": "ニューボーンの撮影パターン追加",
+      "price": 5000,
+      "unit": "1パターン"
+    },
+    {
+      "name": "ニューボーンのAI背景加工",
+      "price": 3300,
+      "unit": "1カット"
+    },
+    {
+      "name": "ニューボーンのアクリル命名プレート",
+      "price": 5500,
+      "unit": "1点",
+      "notes": "必要情報の受領後、約2週間でお届け。撮影後も注文可。"
+    },
+    {
+      "name": "七五三のアンティークレースセット（2027年）",
+      "price": 5000,
+      "notes": "レースの傘・カフス・扇子を撮影に使用。"
+    },
+    {
+      "name": "ウェディングの美肌・輪郭レタッチ",
+      "price": 10000
+    }
+  ],
+  "locations": [
+    {
+      "name": "糸島・芥屋",
+      "notes": "砂浜と海を背景に撮影できます。"
+    },
+    {
+      "name": "志賀島・海の中道周辺",
+      "notes": "志賀島まで続く海辺のエリアです。施設によって入場料や駐車場代がかかります。"
+    },
+    {
+      "name": "奈多海岸",
+      "notes": "玄界灘に面した長い砂浜です。"
+    },
+    {
+      "name": "百道浜",
+      "notes": "砂浜と福岡タワーのある街並みを一緒に撮れます。条件によって撮影許可料がかかります。"
+    },
+    {
+      "name": "夏井ヶ浜はまゆう公園",
+      "notes": "響灘を見渡す海岸です。北九州方面にお住まいの方が対象です。"
+    }
+  ],
+  "coordination": [
+    {
+      "title": "ニューボーン",
+      "notes": "かご・背景・家族写真などから3パターン。手足のアップも撮影します。撮影用の小物・背景・照明を持参します。Newborn.Rentalの小物を撮影で使う場合、追加の小物代はかかりません。 撮影場所は畳1枚分以上を目安にご用意ください。お部屋を暖め、赤ちゃんの様子に合わせて授乳や休憩を挟みます。"
+    },
+    {
+      "title": "お宮参り・七五三・家族写真",
+      "notes": "産着・着物・千歳飴・思い出の品など、お持ちいただいたものを撮影に取り入れます。"
+    },
+    {
+      "title": "ウェディング",
+      "notes": "撮影場所と衣装を相談し、ブーケ・指輪・思い出の品なども撮影に取り入れます。"
+    },
+    {
+      "title": "入学・成人式・記念撮影",
+      "notes": "ランドセル・制服・振袖に合わせた小物などを撮影に取り入れます。"
+    }
+  ],
+  "delivery": {
+    "timing": "撮影から約2週間",
+    "channels": [
+      "Amazon Photos",
+      "LINEアルバム"
+    ]
+  },
+  "booking": {
+    "channels": [
+      "LINE公式アカウント",
+      "メール"
+    ],
+    "confirmation": "日程と撮影場所を確認したあとに確定します。",
+    "url": "https://qooga-photolab.jp/?view=plans#request"
+  },
+  "sources": [
+    {
+      "title": "撮影プラン・料金・出張エリア",
+      "url": "https://qooga-photolab.jp/?view=plans"
+    },
+    {
+      "title": "ウェディング撮影・ロケ地案内",
+      "url": "https://qooga-photolab.jp/?view=wedding"
+    },
+    {
+      "title": "福岡旅行フォト",
+      "url": "https://qooga-photolab.jp/?view=fukuoka-trip&lang=ja"
+    },
+    {
+      "title": "撮影料金一覧PDF",
+      "url": "https://drive.google.com/file/d/1RmjZI5v6-Y5RUzxHdGG_TZKgaWLUpYs3/view"
+    }
+  ]
+}
