@@ -362,6 +362,20 @@
       "map_query": "BeachHouse StyleCafe sunflower 福岡市西区今津4420-1",
       "source_url": "https://fukuoka-westcoast.com/sunflower/",
       "featured_for_wedding": true
+    },
+    {
+      "name": "大宰府政庁跡",
+      "notes": "太宰府市の史跡。広い草地や周りの木々を背景に、自然の中で歩く姿や引きの写真を撮りたい方におすすめです。",
+      "map_query": "大宰府政庁跡 太宰府市",
+      "source_url": "https://www.city.dazaifu.lg.jp/site/bunkazai/33684.html",
+      "featured_for_wedding": true
+    },
+    {
+      "name": "水城跡",
+      "notes": "史跡の土塁や木々、季節の草花が背景になるロケ地です。地図は水城館のある東門跡周辺を示します。",
+      "map_query": "水城跡 水城館 太宰府市",
+      "source_url": "https://www.city.dazaifu.lg.jp/site/kanko/11428.html",
+      "featured_for_wedding": true
     }
   ],
   "coordination": [
@@ -660,5 +674,14 @@
       "title": "千歳飴とご祈祷の順番",
       "notes": "千歳飴を持った姿は、七五三でよく撮る一枚です。神社によってはご祈祷のあとに受け取るため、先に撮影する予定なら、千歳飴を受け取る時間を確認するか、必要に応じてご持参ください。"
     }
-  ]
+  ],
+  "omiyamairi_preparation": {
+    "bring": "祝い着（産着・掛け着）は、必ずお客さまでご用意のうえお持ちください。掛け方は当日クウガがご案内します。",
+    "feeding": "赤ちゃんのペースに合わせて、撮影の途中でも授乳やミルクの休憩を取れます。大人が着物を着る場合は、授乳と着付け・ご祈祷・撮影の順番や休憩場所を事前に考えておくと安心です。",
+    "permission": "撮影許可は他の出張撮影と同じく、まずはお客さまから神社へお電話をお願いします。ご祈祷中と境内の撮影条件は別の場合があります。",
+    "video": {
+      "title": "お宮参りの祝い着の掛け方（らかんスタジオ）",
+      "url": "https://www.youtube.com/watch?v=HEIy7ul9VKg"
+    }
+  }
 }
