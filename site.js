@@ -16,9 +16,13 @@ function link(title, url) {
 
 function definitionList(id, entries) {
   const list = byId(id);
-  for (const [title, text] of entries) {
+  for (const [title, text, sourceUrl] of entries) {
     const group = element("div");
-    group.append(element("dt", title), element("dd", text));
+    const description = element("dd", text);
+    if (sourceUrl) {
+      description.append(element("br"), link(`${title}の公式案内`, sourceUrl));
+    }
+    group.append(element("dt", title), description);
     list.append(group);
   }
 }
@@ -58,7 +62,14 @@ function render(data) {
     `出張費 ${yen(minimum_fee)}${variable ? "〜" : ""}`, areas,
   ]));
   byId("location-costs").textContent = charges.location_costs;
-  definitionList("location-list", data.locations.map(({ name, notes }) => [name, notes]));
+  byId("location-guidance").textContent = data.location_guidance;
+  definitionList("location-list", data.locations.map(({ name, notes, source_url }) => [name, notes, source_url]));
+
+  const newborn = data.newborn_session;
+  const extraPattern = data.options.find(({ id }) => id === newborn.extra_pattern_option_id);
+  byId("newborn-pattern-fees").textContent = `基本料金には${newborn.included_patterns}パターンが含まれます。追加は${extraPattern.unit}につき＋${yen(extraPattern.price)}です。`;
+  definitionList("newborn-preparation", newborn.preparation.map(({ title, notes }) => [title, notes]));
+  definitionList("newborn-patterns", newborn.patterns.map(({ title, notes }) => [title, notes]));
   definitionList("coordination", data.coordination.map(({ title, notes }) => [title, notes]));
 
   byId("delivery").textContent = `${data.delivery.timing}で、${data.delivery.channels.join("と")}の両方にてお渡しします。`;
@@ -75,7 +86,7 @@ function render(data) {
 
 async function load() {
   try {
-    const response = await fetch("./data.json");
+    const response = await fetch("./data.json?v=2");
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     render(await response.json());
   } catch {
