@@ -76,6 +76,12 @@ function render(data) {
   definitionList("newborn-patterns", newborn.patterns.map(({ title, notes }) => [title, notes]));
   definitionList("coordination", data.coordination.map(({ title, notes }) => [title, notes]));
 
+  const permission = data.shooting_permission;
+  byId("permission-introduction").textContent = permission.introduction;
+  byId("permission-phone-example").textContent = permission.phone_example;
+  byId("permission-checklist").append(...permission.checklist.map((item) => element("li", item)));
+  definitionList("permission-locations", permission.locations.map(({ name, notes, source_url }) => [name, notes, source_url]));
+
   byId("delivery").textContent = `${data.delivery.timing}で、${data.delivery.channels.join("と")}の両方にてお渡しします。`;
   byId("booking-text").textContent = `${data.booking.channels.join("または")}でお申し込みいただけます。${data.booking.confirmation}`;
   byId("booking-link").href = data.booking.url;
@@ -90,7 +96,7 @@ function render(data) {
 
 async function load() {
   try {
-    const response = await fetch("./data.json?v=3");
+    const response = await fetch("./data.json?v=4");
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     render(await response.json());
   } catch {

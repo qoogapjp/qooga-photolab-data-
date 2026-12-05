@@ -66,6 +66,13 @@ function render(data) {
   const plan = data.plans.find(({ name }) => name === "七五三");
   byId("shoot-price").textContent = `基本料金 ${yen(plan.price)}（税込）／ 約${plan.duration} ／ ${plan.photos}`;
   byId("shoot-delivery").textContent = `お写真は${data.delivery.timing}で、${data.delivery.channels.join("と")}の両方にてお渡しします。`;
+  const preparation = byId("shichigosan-preparation");
+  for (const { title, notes } of data.shichigosan_preparation) {
+    const group = element("div");
+    group.append(element("dt", title), element("dd", notes));
+    preparation.append(group);
+  }
+
   const guide = data.shrine_guide;
   byId("shrine-introduction").textContent = guide.introduction;
   byId("shrine-rules").textContent = guide.rules;
@@ -90,7 +97,7 @@ function render(data) {
 
 async function load() {
   try {
-    const response = await fetch("./data.json?v=3");
+    const response = await fetch("./data.json?v=4");
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     render(await response.json());
   } catch {
