@@ -1,0 +1,499 @@
+[
+  {
+    "src": "./assets/hero-gallery/gallery-white-car-wedding.webp",
+    "alt": "水色の壁を背に白い車の窓越しに笑い合う新郎新婦",
+    "position": "50% 81%",
+    "width": 480,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-small-prayer.webp",
+    "alt": "神社で手を合わせる晴れ着姿の子ども",
+    "position": "18% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-blue-newborn.webp",
+    "alt": "青い花のそばで水色のおくるみに包まれて眠る赤ちゃん",
+    "position": "57% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-light-portrait.webp",
+    "alt": "緑の光が重なる横顔のポートレート",
+    "position": "50% 50%",
+    "width": 720,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-mother.webp",
+    "alt": "横を向いた女性のモノクロポートレート",
+    "position": "50% 50%",
+    "width": 720,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-shore-football.webp",
+    "alt": "砂浜でサッカーボールを蹴るユニフォーム姿の新郎",
+    "position": "50% 30%",
+    "width": 480,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-petal-shower.webp",
+    "alt": "桜の花びらが舞う中、透明な傘を差す大人と笑う子ども",
+    "position": "50% 100%",
+    "width": 578,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-red-socks.webp",
+    "alt": "床に並んで座り笑い合う二人",
+    "position": "50% 90%",
+    "width": 480,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-hakozaki.webp",
+    "alt": "白い和傘の下に集まる家族",
+    "position": "50% 64%",
+    "width": 480,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-spring-wind.webp",
+    "alt": "白い花の間を歩くワンピース姿の子ども",
+    "position": "46% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-motorcycle-portrait.webp",
+    "alt": "日差しの中でバイクのそばにしゃがんで笑う男性",
+    "position": "50% 66%",
+    "width": 480,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-tulip-newborn.webp",
+    "alt": "白いおくるみに包まれ、チューリップのそばで眠る赤ちゃん",
+    "position": "50% 75%",
+    "width": 480,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-lantern-alley.webp",
+    "alt": "色とりどりの灯りが並ぶ路地で肩を寄せて笑う二人",
+    "position": "50% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-three-year-smile.webp",
+    "alt": "木でできた数字の3を持って笑う晴れ着姿の子ども",
+    "position": "50% 46%",
+    "width": 480,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-translucent-blue.webp",
+    "alt": "淡い青に透ける花びらのクローズアップ",
+    "position": "50% 50%",
+    "width": 720,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-wedding-blessing.webp",
+    "alt": "白いドレス姿で額を寄せ合う女性と子ども",
+    "position": "55% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-kitchen-smile.webp",
+    "alt": "調理台の向こうで包丁を手に笑顔を見せる料理人",
+    "position": "50% 37%",
+    "width": 480,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-miyazaki-grass.webp",
+    "alt": "青空を背景に揺れる金色の草の穂",
+    "position": "50% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-shared-smile.webp",
+    "alt": "手描きの似顔絵が入ったスマートフォンを手に笑う二人",
+    "position": "44% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-shrine-blessing.webp",
+    "alt": "社殿に差し込む光の中でご祈祷を受ける家族",
+    "position": "66% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-violet-portrait.webp",
+    "alt": "紫の花と緑に囲まれてほほえむ女性",
+    "position": "50% 37%",
+    "width": 480,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-blessing.webp",
+    "alt": "木漏れ日の中で赤ちゃんを抱く家族",
+    "position": "50% 30%",
+    "width": 480,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-shore-wedding.webp",
+    "alt": "夕日が差す砂浜に立つ新郎新婦",
+    "position": "50% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-little-celebration.webp",
+    "alt": "緑に囲まれた石畳で目をぎゅっと閉じる晴れ着姿の子ども",
+    "position": "50% 57%",
+    "width": 480,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-runa.webp",
+    "alt": "暗い水の中を泳ぐ青い体と赤いひれの魚",
+    "position": "50% 52%",
+    "width": 576,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-nagasaki-mask.webp",
+    "alt": "赤い提灯の下で青い面をつけた演者が拳を掲げる",
+    "position": "43% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-family-three.webp",
+    "alt": "緑を背景に白い服の赤ちゃんを抱く家族",
+    "position": "50% 35%",
+    "width": 480,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/plan-newborn-1327.webp",
+    "alt": "花に囲まれて眠る赤ちゃん",
+    "position": "57% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-winter-smile.webp",
+    "alt": "冬の日差しの中で両手を頬に添えて笑う子ども",
+    "position": "50% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-spring-storm.webp",
+    "alt": "桜の下で笑う二人の子ども",
+    "position": "50% 50%",
+    "width": 720,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-musician.webp",
+    "alt": "黄色い背景でヘッドホンをつけた子ども",
+    "position": "50% 50%",
+    "width": 720,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/plan-wedding-1327.webp",
+    "alt": "白い車のそばで顔を寄せる新郎新婦",
+    "position": "49% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-impacts.webp",
+    "alt": "両手にイチゴをのせた人物のポートレート",
+    "position": "100% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-hanging-ornaments.webp",
+    "alt": "色とりどりのつるし飾りのそばに立つ着物姿の子ども",
+    "position": "42% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-lantern-group.webp",
+    "alt": "提灯の並ぶ神社で思い思いのポーズをとる五人",
+    "position": "54% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/plan-shichigosan-1330.webp",
+    "alt": "落ち葉を舞わせる七五三の家族",
+    "position": "48% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/plan-your-story-1327.webp",
+    "alt": "春の花の中で犬を抱く女性",
+    "position": "51% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-petal-carpet.webp",
+    "alt": "花びらの上に寝転ぶ子どもたち",
+    "position": "42% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-spring-pair.webp",
+    "alt": "桜の季節に寄り添う二人",
+    "position": "50% 32%",
+    "width": 480,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-spring-walk.webp",
+    "alt": "春の道を並んで歩く家族",
+    "position": "52% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-picnic-reach.webp",
+    "alt": "屋外でカメラに手を伸ばす子ども",
+    "position": "50% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-duckling-newborn.webp",
+    "alt": "アヒルのぬいぐるみと眠る赤ちゃん",
+    "position": "50% 57%",
+    "width": 576,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-pink-siblings.webp",
+    "alt": "ピンクの布の上に並んだきょうだい",
+    "position": "50% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-sunglasses-family.webp",
+    "alt": "サングラスをかけてポーズをとる家族",
+    "position": "50% 38%",
+    "width": 480,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-family-reunion.webp",
+    "alt": "米寿のお祝いに集まった家族",
+    "position": "47% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-birthday-flowers.webp",
+    "alt": "米寿祝いの花束に目を落とす女性",
+    "position": "67% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-schoolbags-at-mizuki.webp",
+    "alt": "桜の下に並んだランドセル",
+    "position": "50% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-mizuki-family.webp",
+    "alt": "顔を寄せて微笑む三人",
+    "position": "39% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-chair-at-mizuki.webp",
+    "alt": "木の椅子の横に立つ子ども",
+    "position": "50% 83%",
+    "width": 480,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-lakeside-family.webp",
+    "alt": "水辺に並ぶ四人家族",
+    "position": "50% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-bottle-in-window-light.webp",
+    "alt": "窓辺の光が差し込むテーブルに置かれた哺乳びん",
+    "position": "19% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-three-toy-figures.webp",
+    "alt": "テーブルの上に並んだ三体の人形",
+    "position": "47% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-siblings-with-plush-toys.webp",
+    "alt": "ぬいぐるみに囲まれ、見つめ合うきょうだい",
+    "position": "50% 50%",
+    "width": 720,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-shrine-family-laughter.webp",
+    "alt": "赤ちゃんを抱いて笑い合う家族",
+    "position": "50% 50%",
+    "width": 720,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-baby-holding-finger.webp",
+    "alt": "大人の指を握る赤ちゃんの小さな手",
+    "position": "68% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-birthday-gifts.webp",
+    "alt": "誕生日のプレゼントを見つめる子どもと家族",
+    "position": "68% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-first-birthday-cake.webp",
+    "alt": "誕生日ケーキを前に笑う一歳の子ども",
+    "position": "54% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-flower-bonnet.webp",
+    "alt": "花に囲まれ白い帽子で眠る赤ちゃん",
+    "position": "50% 45%",
+    "width": 480,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-soft-hammock.webp",
+    "alt": "布に包まれて眠る赤ちゃん",
+    "position": "40% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-newborn-details-sepia.webp",
+    "alt": "小さな手足や表情を集めたセピア色の組写真",
+    "position": "50% 50%",
+    "width": 720,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-newborn-details-monochrome.webp",
+    "alt": "小さな手足や表情を集めた白黒の組写真",
+    "position": "50% 50%",
+    "width": 720,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-lion-knit.webp",
+    "alt": "ライオンの帽子をかぶって眠る赤ちゃん",
+    "position": "44% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-tiny-cheek.webp",
+    "alt": "指でそっと頬に触れられる赤ちゃん",
+    "position": "53% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-white-flower-nest.webp",
+    "alt": "白い花の輪の中で眠る赤ちゃん",
+    "position": "52% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-forest-veil.webp",
+    "alt": "森の小道を歩く新郎新婦と長いベール",
+    "position": "50% 58%",
+    "width": 480,
+    "height": 720
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-draft-wedding-bouquet.webp",
+    "alt": "車のそばに座る花嫁とオレンジ色の花束",
+    "position": "41% 50%",
+    "width": 720,
+    "height": 480
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-alley-wedding.webp",
+    "alt": "路地で向かい合う新郎新婦とガラスに映る花嫁",
+    "position": "76% 50%",
+    "width": 760,
+    "height": 506
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-maternity-bouquet.webp",
+    "alt": "白いドレスで花束を抱き、おなかに手を添える女性",
+    "position": "50% 53%",
+    "width": 651,
+    "height": 760
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-maternity-seated.webp",
+    "alt": "黒い背景の前に座り、おなかに両手を添える女性",
+    "position": "50% 53%",
+    "width": 506,
+    "height": 760
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-school-cherry-blossoms.webp",
+    "alt": "桜の下でランドセルを背負い、きょうだいで寄り添う子どもたち",
+    "position": "50% 92%",
+    "width": 506,
+    "height": 760
+  },
+  {
+    "src": "./assets/hero-gallery/gallery-maternity-playing-outdoors.webp",
+    "alt": "春の木立で子どもの両手を取って遊ぶ女性",
+    "position": "50% 45%",
+    "width": 506,
+    "height": 760
+  }
+]

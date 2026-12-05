@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="クウガ写真研究所の撮影料金、ロケ地、撮影準備、納品と予約の案内。">
   <title>撮影データバンク | クウガ写真研究所</title>
-  <link rel="stylesheet" href="./style.css?v=5">
+  <link rel="stylesheet" href="./style.css?v=6">
   <script src="./site.js?v=4" defer></script>
+  <script src="./hero-gallery.js" defer></script>
 </head>
 <body>
   <header>
@@ -21,8 +22,8 @@
         <h1><span>撮影データバンク</span><strong lang="en">PHOTO<br>DATA BANK</strong></h1>
         <p class="intro">福岡・佐賀を中心とした出張撮影の料金、ロケ地、撮影前の準備をご案内します。</p>
       </div>
-      <div class="hero-visual">
-        <img class="hero-photo" src="./assets/hero-round-moon.jpg" alt="" width="1530" height="1916" fetchpriority="high">
+      <div class="hero-visual" id="hero-gallery">
+        <img class="hero-photo" src="./assets/hero-gallery/gallery-white-car-wedding.webp" alt="水色の壁を背に白い車の窓越しに笑い合う新郎新婦" width="480" height="720" style="object-position:50% 81%" fetchpriority="high">
         <picture class="pixel-glitter pixel-glitter-top">
           <source media="(prefers-reduced-motion: reduce)" srcset="./assets/glitter.png">
           <img src="./assets/glitter.gif" alt="" width="112" height="84">
@@ -31,6 +32,7 @@
           <source media="(prefers-reduced-motion: reduce)" srcset="./assets/glitter.png">
           <img src="./assets/glitter.gif" alt="" width="84" height="63">
         </picture>
+        <button type="button" class="hero-gallery-toggle" id="hero-gallery-toggle" hidden>写真を止める</button>
       </div>
     </div>
     <nav class="page-index" aria-label="ページ内メニュー">
