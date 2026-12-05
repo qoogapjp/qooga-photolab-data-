@@ -262,3 +262,15 @@ footer ul { display: flex; flex-wrap: wrap; gap: .35rem 1rem; padding: 0; list-s
   .section-title:hover::after,
   .hero-visual:hover .pixel-glitter { animation: none; }
 }
+
+.shoot-intro { padding-top: clamp(2rem, 6vw, 4rem); }
+.shoot-intro > p { max-width: 40em; }
+#shoot-price { font-size: 1.125rem; font-weight: 700; }
+.shrine-card { padding: 1rem; background: var(--paper); border: 2px ridge #b897ca; }
+.shrine-card > p { margin-block: .65rem; }
+.shrine-card figure { margin: .65rem 0; }
+.shrine-card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.shrine-card figcaption { margin-top: .3rem; font-size: .875rem; overflow-wrap: anywhere; }
+.shrine-links { display: flex; flex-wrap: wrap; column-gap: .8rem; }
+.shrine-map summary { cursor: pointer; color: var(--link-blue); text-decoration: underline; }
+.shrine-map iframe { display: block; width: 100%; height: 220px; margin-top: .5rem; border: 1px solid var(--rule); }

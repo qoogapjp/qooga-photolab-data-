@@ -16,11 +16,15 @@ function link(title, url) {
 
 function definitionList(id, entries) {
   const list = byId(id);
-  for (const [title, text, sourceUrl] of entries) {
+  for (const [title, text, sourceUrl, mapQuery] of entries) {
     const group = element("div");
     const description = element("dd", text);
     if (sourceUrl) {
       description.append(element("br"), link(`${title}の公式案内`, sourceUrl));
+    }
+    if (mapQuery) {
+      const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery)}`;
+      description.append(element("br"), link(`${title}の地図（Googleマップ）`, mapUrl));
     }
     group.append(element("dt", title), description);
     list.append(group);
@@ -32,7 +36,7 @@ function render(data) {
     const row = element("tr");
     const title = element("th");
     title.scope = "row";
-    title.append(link(plan.name, plan.url));
+    title.append(link(plan.name, plan.detail_url ?? plan.url));
     const delivery = [
       plan.photos,
       plan.special_edits && `特別編集 ${plan.special_edits}カット`,
@@ -63,7 +67,7 @@ function render(data) {
   ]));
   byId("location-costs").textContent = charges.location_costs;
   byId("location-guidance").textContent = data.location_guidance;
-  definitionList("location-list", data.locations.map(({ name, notes, source_url }) => [name, notes, source_url]));
+  definitionList("location-list", data.locations.map(({ name, notes, source_url, map_query }) => [name, notes, source_url, map_query ?? name]));
 
   const newborn = data.newborn_session;
   const extraPattern = data.options.find(({ id }) => id === newborn.extra_pattern_option_id);
@@ -86,7 +90,7 @@ function render(data) {
 
 async function load() {
   try {
-    const response = await fetch("./data.json?v=2");
+    const response = await fetch("./data.json?v=3");
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     render(await response.json());
   } catch {

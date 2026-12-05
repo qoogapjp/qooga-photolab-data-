@@ -45,7 +45,8 @@
       "photos": "75〜200枚",
       "special_edits": null,
       "usb": false,
-      "url": "https://qooga-photolab.jp/?view=plans#rates"
+      "url": "https://qooga-photolab.jp/?view=plans#rates",
+      "detail_url": "./shichigosan.html"
     },
     {
       "name": "マタニティフォト",
@@ -332,6 +333,12 @@
       "name": "神野公園こども遊園地",
       "notes": "佐賀市にあるレトロな遊園地。遊園地らしい、遊び心のあるウェディングフォトを撮りたい方におすすめです。撮影の可否や条件は、日程を決める前に施設へ確認します。",
       "source_url": "https://www.city.saga.lg.jp/kanko/kanko-spot/2/1820.html"
+    },
+    {
+      "name": "バルディ・ダイナー奥の屋根付き通路（天神・警固）",
+      "notes": "天神から今泉・警固を歩きながら撮る街ブラ撮影に、クウガのおすすめ。上人橋通りのBALDY DINERが目印です。煉瓦や店先の灯り、窓への映り込みを生かしやすく、屋根があるので小雨の日の候補にも。クウガの撮影実績がある場所で、利用条件は撮影前に確認します。",
+      "map_query": "BALDY DINER 福岡市中央区警固1-15-50",
+      "source_url": "https://baldy-diner.owst.jp/"
     }
   ],
   "coordination": [
@@ -383,6 +390,10 @@
     {
       "title": "撮影料金一覧PDF",
       "url": "https://drive.google.com/file/d/1RmjZI5v6-Y5RUzxHdGG_TZKgaWLUpYs3/view"
+    },
+    {
+      "title": "クウガのLovegraphプロフィール",
+      "url": "https://lovegraph.me/photographers/qooga"
     }
   ],
   "newborn_session": {
@@ -421,5 +432,159 @@
       }
     ]
   },
-  "location_guidance": "海辺の緑は松林が多く、松の雰囲気がお好みなら撮影できます。花や明るい緑を画面いっぱいに入れたい方には、植物園や石橋文化センターなどの庭園もおすすめです。撮影の可否・空き・使用料は、日程と撮影内容に合わせて確認します。"
+  "location_guidance": "海辺の緑は松林が多く、松の雰囲気がお好みなら撮影できます。花や明るい緑を画面いっぱいに入れたい方には、植物園や石橋文化センターなどの庭園もおすすめです。撮影の可否・空き・使用料は、日程と撮影内容に合わせて確認します。",
+  "photographer": {
+    "name": "クウガ",
+    "area": "小郡市を拠点に、福岡市から佐賀市を中心に活動",
+    "lovegraph_since": "2016-04",
+    "experience_years": "15年以上",
+    "theme": "全人類が主役",
+    "introduction": [
+      "福岡・佐賀を中心に活動するLovegraphフォトグラファー、クウガです。2016年4月からLovegraphで撮影を始め、撮影歴は15年以上。何気ない日常の表情も、特別な日の晴れ姿も、その人らしさが伝わるように残しています。",
+      "お宮参り・七五三・家族写真が得意。三児の母として、お子さまとのコミュニケーションを大切にしています。人見知りのお子さまも、元気いっぱいのお子さまも大歓迎。ポケモンやアニメ、映画、音楽、アートが好きです。",
+      "ウェディングでは絶景や、絵画・音楽・映画から着想を得た作品づくりも得意です。ナチュラルな色味から海外フィルム風のブラウンまで、撮りたい雰囲気に合わせて仕上げます。PhotoshopやAIを使った写真編集も得意です。"
+    ],
+    "awards": [
+      "2019年度 年間Lovegraph Best Polish賞",
+      "2019年3月 MVP",
+      "2019年10月 MVP",
+      "2019年11月 MVP"
+    ],
+    "lovegraph_url": "https://lovegraph.me/photographers/qooga"
+  },
+  "shrine_guide": {
+    "introduction": "七五三・お宮参りの神社選びもご相談ください。宇美八幡宮や久留米の水天宮などで撮影経験があります。お住まいからのアクセス、境内の雰囲気、混雑、撮影ルールを踏まえて、ご家族に合った場所をご提案します。",
+    "rules": "以下はクウガ写真研究所へのご相談先です。ご祈祷中の撮影、境内で撮影できる範囲、事前申請や奉納金は神社ごとに異なります。撮影日時を確定する前に最新の条件を確認します。",
+    "recommended": [
+      {
+        "name": "宇美八幡宮",
+        "area": "福岡県糟屋郡宇美町",
+        "map_query": "宇美八幡宮 福岡県糟屋郡宇美町",
+        "notes": "安産・育児の信仰で知られ、お宮参りにもよく選ばれる場所。クウガの撮影経験があります。",
+        "source_url": "https://www.umi-hachimangu.or.jp/",
+        "photo": {
+          "file": "assets/shrines/umi.webp",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Torii_and_stele_of_Umi_Hachiman_Shrine.JPG",
+          "author": "そらみみ",
+          "license": "CC BY-SA 4.0",
+          "changes": "ウェブ用に縮小・形式変換",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        "shooting_fee_guidance": {
+          "amount": 1000,
+          "type": "奉納金",
+          "verify_before_booking": true
+        }
+      },
+      {
+        "name": "全国総本宮 水天宮",
+        "area": "福岡県久留米市",
+        "map_query": "全国総本宮 水天宮 福岡県久留米市",
+        "notes": "クウガの撮影経験がある神社。公式案内では、ご祈願を受けた方の出張撮影が対象です。原則お祓い後の撮影で、当日は撮影前に社務所の許可が必要です。",
+        "source_url": "https://suitengu.net/ご祈願についてのお願い/",
+        "photo": {
+          "file": "assets/shrines/suitengu.webp",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Haiden_of_Suiten_Shrine.jpg",
+          "author": "そらみみ",
+          "license": "CC BY-SA 4.0",
+          "changes": "ウェブ用に縮小・形式変換",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      {
+        "name": "宝満宮 竈門神社",
+        "area": "福岡県太宰府市",
+        "map_query": "宝満宮 竈門神社 福岡県太宰府市",
+        "notes": "宝満山のふもとで、緑や季節の風景を取り入れたい方に。撮影の日時と条件は事前に確認します。",
+        "source_url": "https://kamadojinja.or.jp/",
+        "photo": {
+          "file": "assets/shrines/kamado.webp",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Haiden_of_Kamado_Shrine_4.jpg",
+          "author": "そらみみ",
+          "license": "CC BY-SA 4.0",
+          "changes": "ウェブ用に縮小・形式変換",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      {
+        "name": "筥崎宮",
+        "area": "福岡市東区箱崎",
+        "map_query": "筥崎宮 福岡市東区箱崎",
+        "notes": "楼門や参道を背景にした撮影の候補。同行撮影には注意事項があり、ご祈願中の本殿内撮影などはできません。",
+        "source_url": "https://hakozakigu.or.jp/omatsuri/shichigosan/",
+        "photo": {
+          "file": "assets/shrines/hakozaki.webp",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Romon_Gate_of_Hakozaki_Shrine.JPG",
+          "author": "そらみみ",
+          "license": "CC BY-SA 4.0",
+          "changes": "ウェブ用に縮小・形式変換",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      {
+        "name": "櫛田神社",
+        "area": "福岡市博多区上川端町",
+        "map_query": "櫛田神社 福岡市博多区上川端町",
+        "notes": "博多の街なかで七五三やお宮参りを予定している方に。境内での撮影条件は事前に確認します。",
+        "source_url": "https://yokanavi.com/spots/26906/",
+        "photo": {
+          "file": "assets/shrines/kushida.webp",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Kushida_shrine.jpeg",
+          "author": "FOMALHAUT",
+          "license": "パブリックドメイン",
+          "changes": "ウェブ用に縮小・形式変換"
+        },
+        "shooting_fee_guidance": {
+          "amount": 1000,
+          "type": "奉納金",
+          "verify_before_booking": true
+        }
+      },
+      {
+        "name": "香椎宮",
+        "area": "福岡市東区香椎",
+        "map_query": "香椎宮 福岡市東区香椎",
+        "notes": "木々や社殿の雰囲気を入れたいときの候補。出張撮影の条件は事前に確認します。",
+        "source_url": "https://kashiigu.com/",
+        "photo": {
+          "file": "assets/shrines/kashii.webp",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Kashii-gu-Main-Hall.JPG",
+          "author": "WolfgangMichel",
+          "license": "CC0 1.0",
+          "changes": "ウェブ用に縮小・形式変換",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      },
+      {
+        "name": "福岡縣護國神社",
+        "area": "福岡市中央区六本松",
+        "map_query": "福岡縣護國神社 福岡市中央区六本松",
+        "notes": "鳥居や参道、緑を背景にした撮影の候補。本殿・拝殿内での撮影は施設の案内に従います。",
+        "source_url": "https://fukuoka-gokoku.jp/kigan/",
+        "photo": {
+          "file": "assets/shrines/gokoku.webp",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Grand_torii_of_Fukuoka_Prefecture_Gokoku_Shrine.JPG",
+          "author": "そらみみ",
+          "license": "CC BY-SA 4.0",
+          "changes": "ウェブ用に縮小・形式変換",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    ],
+    "unavailable": [
+      {
+        "name": "太宰府天満宮",
+        "area": "太宰府市",
+        "notes": "クウガ写真研究所ではお受けしていません。初宮詣・七五三詣では太宰府天満宮カメラマン組合の加盟カメラマンに限り撮影できます。",
+        "source_url": "https://www.dazaifutenmangu.or.jp/faq"
+      },
+      {
+        "name": "住吉神社",
+        "area": "福岡市博多区",
+        "notes": "クウガ写真研究所ではお受けしていません。ご祈願等の境内記念撮影は神社指定の業者に限られます。",
+        "source_url": "https://www.nihondaiichisumiyoshigu.jp/about-shooting/"
+      }
+    ],
+    "favorite_spots_url": "https://maps.app.goo.gl/7E8qGiiepkJw5XpZ7"
+  }
 }
