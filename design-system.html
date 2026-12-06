@@ -3,60 +3,170 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="クウガ写真研究所のロゴ、色、文字、写真、画面の部品をまとめたデザインシステム。">
+  <meta name="description" content="クウガ写真研究所の文字、余白、ボタン、区切り線、写真とギャラリーの実装ガイド。">
   <title>デザインシステム | クウガ写真研究所</title>
-  <link rel="stylesheet" href="./design-system.css">
+  <link rel="stylesheet" href="https://qooga-photolab.jp/wp-admin/admin-post.php?action=qooga_r2_asset&amp;asset=typography.css&amp;v=1.3.93">
+  <link rel="stylesheet" href="https://qooga-photolab.jp/wp-admin/admin-post.php?action=qooga_r2_asset&amp;asset=design-components.css&amp;v=1.3.93">
+  <link rel="stylesheet" href="https://qooga-photolab.jp/wp-admin/admin-post.php?action=qooga_r2_asset&amp;asset=gallery.css&amp;v=1.3.93">
+  <link rel="stylesheet" href="./design-system.css?v=2">
 </head>
 <body>
   <header class="site-header">
     <div class="wrap bar">
-      <a href="https://qooga-photolab.jp/"><img src="./assets/qooga-wordmark.png" alt="クウガ写真研究所" width="168"></a>
-      <a href="./">撮影データバンクに戻る</a>
+      <a href="https://qooga-photolab.jp/"><img src="./assets/qooga-wordmark.png" alt="クウガ写真研究所" width="168" height="40"></a>
+      <a href="./">撮影データバンク</a>
     </div>
   </header>
-  <main class="wrap">
-    <div class="intro">
-      <p class="kicker" lang="en">QOOGA PHOTO LAB</p>
-      <h1>デザインシステム</h1>
-      <p>クウガ写真研究所のサイトと写真保管庫で使う、見た目と操作のガイド。</p>
-      <nav class="jump" aria-label="ページ内メニュー">
-        <a href="#identity">ロゴと色</a><a href="#type">文字</a><a href="#photography">写真</a><a href="#components">画面の部品</a>
-      </nav>
-    </div>
-    <section id="identity">
-      <h2>ロゴと色</h2>
-      <figure class="logo"><img src="./assets/qooga-wordmark.png" alt="クウガ写真研究所のロゴ" width="300"><figcaption>ロゴの周りに余白を取り、淡い無地の背景に置く。</figcaption></figure>
-      <ul class="palette" aria-label="基本の色">
-        <li><span style="--swatch:var(--paper)"></span><strong>生成り</strong><code>#F8F6F2</code></li>
-        <li><span style="--swatch:var(--stone)"></span><strong>グレージュ</strong><code>#877F75</code></li>
-        <li><span style="--swatch:var(--ink)"></span><strong>墨色</strong><code>#272622</code></li>
-        <li><span style="--swatch:var(--accent)"></span><strong>えんじ</strong><code>#793D50</code></li>
-      </ul>
-    </section>
-    <section id="type">
-      <h2>文字</h2>
-      <div class="specimen">
-        <p class="display">残しておきたい場面を。</p>
-        <p>見出しと本文は日本語の角ゴシック。料金や撮影日、納品枚数は数字の幅を揃えて読みやすくする。</p>
-        <p class="number">20,000円 ／ 75〜200枚</p>
+  <div class="wrap layout">
+    <nav class="index" aria-label="デザインシステムの目次">
+      <a href="#identity">ロゴと色</a>
+      <a href="#type">文字と見出し</a>
+      <a href="#layout">余白と区切り</a>
+      <a href="#components">ボタンとフォーム</a>
+      <a href="#photography">写真のサイズ</a>
+      <a href="#gallery">ギャラリー</a>
+      <a href="#application">ページ別の組み立て</a>
+    </nav>
+    <main>
+      <div class="intro">
+        <h1>デザインシステム</h1>
+        <p>クウガ写真研究所の公式サイトで、何を、どの形と順番で見せるか。撮影ページやギャラリーを追加するときの基準です。</p>
+        <p><a href="https://qooga-photolab.jp/?view=plans">本サイトの撮影プラン ↗</a>　<a href="https://qooga-photolab.jp/?view=gallery">本サイトのギャラリー ↗</a></p>
       </div>
-    </section>
-    <section id="photography">
-      <h2>写真</h2>
-      <div class="photos">
-        <img src="./assets/hero-gallery/gallery-white-car-wedding.webp" alt="車の窓越しに笑い合う新郎新婦" loading="lazy">
-        <img src="./assets/hero-gallery/gallery-school-cherry-blossoms.webp" alt="桜の季節の入学記念写真" loading="lazy">
-      </div>
-      <p>写真を広く見せ、人物の表情や構図に合わせてトリミングする。ボタンや説明は写真の外に置く。</p>
-    </section>
-    <section id="components">
-      <h2>画面の部品</h2>
-      <div class="examples">
-        <article><h3>リンクとボタン</h3><a class="primary" href="./#booking">納品・予約を見る</a><a class="secondary" href="./#rates">料金・プランを見る</a></article>
-        <article><h3>アップロードの進捗</h3><label for="sample-progress">200枚中128枚完了 <strong>64%</strong></label><progress id="sample-progress" value="128" max="200">64%</progress></article>
-      </div>
-    </section>
-  </main>
+      <section id="identity">
+        <h2>ロゴと色</h2>
+        <figure class="logo"><img src="./assets/qooga-wordmark.png" alt="クウガ写真研究所のロゴ" width="300"><figcaption>横長の公式ロゴ。撮影ページのヘッダーでは幅168px。比率を保ち、周りは空けて白地に置きます。</figcaption></figure>
+        <ul class="palette" aria-label="公式サイトの基本色">
+          <li><span style="--swatch:#fff"></span><strong>ページ背景</strong><code>#FFFFFF</code></li>
+          <li><span style="--swatch:var(--qooga-ink)"></span><strong>基本の文字</strong><code>#222523</code></li>
+          <li><span style="--swatch:var(--qooga-rule)"></span><strong>区切り線</strong><code>#D8DCD7</code></li>
+          <li><span style="--swatch:var(--qooga-paper)"></span><strong>淡い背景</strong><code>#F7F7F4</code></li>
+          <li><span style="--swatch:var(--qooga-muted)"></span><strong>補足の文字</strong><code>#505854</code></li>
+          <li><span style="--swatch:var(--qooga-accent)"></span><strong>フォーカス・深緑</strong><code>#405A51</code></li>
+        </ul>
+        <p>ページは白を基本に、撮影相談フォームは淡い緑 <code>#F4F6F3</code> で囲みます。ボタンの淡い色は分類の目印に使い、名前や操作は文字でも伝えます。写真タイルは作品の色をそのまま見せます。</p>
+      </section>
+      <section id="type">
+        <h2>文字と見出し</h2>
+        <p>欧文と数字は <strong>Helvetica Neue</strong> を先に使い、Helvetica、Arialの順に代替します。日本語は <strong>Noto Sans JP</strong> をWebフォントで読み込み、ヒラギノ角ゴ、游ゴシックへ順に代替します。通常の本文は500、見出し・強調は700です。簡体字ページは簡体字向けのフォントに切り替えます。</p>
+        <div class="specimen">
+          <p class="eyebrow" lang="en">LOCATION PHOTOGRAPHY</p>
+          <p class="display">家族写真の出張撮影</p>
+          <p class="sample-h2">撮影場所と許可</p>
+          <p class="sample-h3">緑のある公園</p>
+          <p>お子さまから祖父母まで、ご家族のペースで撮ります。</p>
+          <p class="numbers"><strong>20,000円</strong> ／ 75〜200枚</p>
+        </div>
+        <dl class="rules">
+          <div><dt>ページ見出し H1</dt><dd>撮影ジャンルやページの名前を1つ。撮影ページでは <code>32px〜64px</code>、太さ700、字間 <code>.08em</code>。英字ラベルを添える場合は見出しの上に置き、<code>.78rem</code>、字間 <code>.18em</code>。</dd></div>
+          <div><dt>セクション H2</dt><dd>「撮影場所と許可」「撮影前の準備」のように、読者がそこで探す情報を書く。撮影ページでは <code>1.35〜1.75rem</code>、行高 <code>1.4</code>。</dd></div>
+          <div><dt>グループ H3・項目 H4</dt><dd>H3は「緑のある公園」などの分類。H4はグループ内の施設名。分類なしで地図が直接並ぶページは施設名にH3を使います。</dd></div>
+          <div><dt>本文・補足・料金</dt><dd>撮影ページの本文は <code>16px / 1.7</code>。ホームの読み物は <code>14.4〜16px / 1.95</code>。補足・キャプションは <code>.85〜.88rem</code>。料金表は等幅数字を使い、「20,000円」「75〜200枚」のように単位まで表記します。</dd></div>
+          <div><dt>ホームの章見出し</dt><dd>日本語を主見出しに、英字の短い副見出しを添えます。日本語は通常 <code>1.5〜2.85rem</code>、スマホでは <code>1.2〜1.4rem</code>。左の1px線で章の始まりを示します。「Photo Plan」は写真への入口なので、英字を大きく取る専用の見出しです。</dd></div>
+        </dl>
+      </section>
+      <section id="layout">
+        <h2>余白と区切り</h2>
+        <div class="spacing-sample" aria-label="撮影詳細の区切り線と余白の見本">
+          <p>ひとつ前の章の説明文。</p>
+          <div class="sample-section"><p class="sample-h2">撮影場所と許可</p><p>章の上に細い線を引き、下に25px空けて見出しを置きます。</p></div>
+        </div>
+        <dl class="rules">
+          <div><dt>ページの横幅</dt><dd>撮影ページは画面幅の90%、最大1120px。ホームの本文は最大1050pxで約84%、幅700px以下は88%。ギャラリーの写真グリッドは画面の端まで広げ、ヘッダー・導入・末尾の案内は撮影ページと同じ幅に揃えます。</dd></div>
+          <div><dt>余白の段階</dt><dd>ラベルと入力欄は4px、ボタンの内側は上下8px・左右12px、ボタン内・フォームの間隔は12px。撮影詳細の写真同士は16px、地図カード同士は24px。細かな部品が近く、別の情報ほど広く見えるようにします。</dd></div>
+          <div><dt>セクションの区切り</dt><dd>撮影ページの情報セクションは上下45pxの間隔、上端に <code>1px solid #D8DCD7</code>、線から見出しまで25px。ウェディングの写真付き章は <code>44〜100px</code> の余白で場面を切り替えます。</dd></div>
+          <div><dt>行とカードの区切り</dt><dd>料金表は項目の上に細線、上下14pxで読み分けます。地図はカードの上に細線、見出しまで14px。写真グリッドは正方形を隙間0で敷き、地図や料金表の罫線を持ち込みません。</dd></div>
+          <div><dt>折り返し</dt><dd>地図カードは260px以上の横幅が取れる場合に横並び。収まらない場合は1列にします。料金表は520px以下で詳細リンクを価格の下へ移し、ボタンはラベルが詰まる前に次の行へ送ります。</dd></div>
+        </dl>
+      </section>
+      <section id="components">
+        <h2>ボタンとフォーム</h2>
+        <p>サイトで使っているボタンと同じCSSで表示しています。カーソルを重ねるか、Tabキーで選ぶと、アイコンと同系色の斜線が左から入ります。動きを減らす設定ではアニメーションを省きます。</p>
+        <div class="component-grid">
+          <div class="qooga-r2">
+            <h3>ホームの案内ボタン</h3>
+            <a class="pill-cta" data-icon="calendar" href="https://qooga-photolab.jp/?view=plans">
+              <span class="cta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-14 5h2m3 0h2m3 0h2"/></svg></span>
+              <span class="cta-copy"><span class="cta-label" lang="en">PHOTO PLANS</span><strong>料金とお申し込み</strong></span><span class="diagonal" aria-hidden="true"></span>
+            </a>
+            <p>白地・1px枠・角丸なし。最大360px、最小高70px、左に44pxのアイコン、右に斜め矢印。</p>
+          </div>
+          <div>
+            <h3>撮影ページの操作</h3>
+            <a class="qooga-button" data-plan="newborn" href="https://qooga-photolab.jp/?view=shooting-detail&amp;genre=newborn#request"><span class="button-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M10 5c-1-2 1-3 3-3M9 12h.01m6 0h.01M10 16c1 1 3 1 4 0"/></svg></span>撮影の相談をしてみる ↗</a>
+            <p>最小高56px、左のアイコンは40px、中の図柄は22px。ラベルは「申し込み文を作る」「文章をコピー」のように、押した後に起こることを書きます。</p>
+          </div>
+          <div>
+            <h3>公式LINEへの導線</h3>
+            <a class="qooga-button button-line" href="https://page.line.me/494loeeb"><span class="button-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11c0-4.4-4-7-9-7s-9 2.6-9 7c0 3.8 3.1 6.4 7.2 7v2.2c0 .6 1 .6 1.6.2C17 17.8 21 15.5 21 11Z"/><path d="M7 11h.01m3.4 0h.01m3.4 0h.01m3.4 0h.01"/></svg></span>公式LINEを開く ↗</a>
+            <p>淡い緑はLINEへの移動に使います。撮影場所や料金表の詳細へ移動するときは、下線つきリンクを使います。</p>
+          </div>
+          <div>
+            <h3>テキストリンク・開閉</h3>
+            <p><a href="https://qooga-photolab.jp/?view=plans#extras">追加料金を見る ↗</a></p>
+            <details class="sample-disclosure"><summary>空き日カレンダーを見る</summary><p>空き状況を確認し、希望日時を入力します。</p></details>
+            <p>ページ移動はリンク、送信やコピーはボタン、開閉は押せる項目名のある開閉部品を使います。</p>
+          </div>
+        </div>
+        <dl class="rules">
+          <div><dt>アイコンと色</dt><dd>ニューボーンは薄桃 <code>#EEE1E6</code>、家族・七五三は砂色 <code>#EEE5D4</code>、ウェディングは藤色 <code>#E7E1EF</code>、ペットなど日常の撮影は淡緑 <code>#DFEAE4</code>。一般の操作は淡い青 <code>#DCE9EF</code>、LINEは緑 <code>#DCEDDF</code>。</dd></div>
+          <div><dt>フォーム</dt><dd>項目名を入力欄の上に置き、任意・必須を明記します。枠は <code>1px #878F87</code>、角丸なし、内側8px。プレースホルダーは記入例に使います。コピーや送信の結果は操作の直後に文章で表示します。</dd></div>
+          <div><dt>写真の上の操作</dt><dd>写真を見せるスライドやギャラリーの前後・閉じるボタンは44×44px。矢印や×だけを表示するときも、読み上げ用の名前を必ず付けます。</dd></div>
+        </dl>
+      </section>
+      <section id="photography">
+        <h2>写真のサイズとトリミング</h2>
+        <div class="photo-examples">
+          <figure><img src="./assets/hero-gallery/gallery-white-car-wedding.webp" alt="車の窓越しに笑い合う新郎新婦" loading="lazy"><figcaption>詳細ページの横長メイン写真　16:9</figcaption></figure>
+          <figure><img src="./assets/hero-gallery/gallery-draft-mizuki-family.webp" alt="水城跡で顔を寄せる家族" loading="lazy"><figcaption>撮影詳細の追加作例　4:3</figcaption></figure>
+        </div>
+        <div class="table-scroll"><table>
+          <thead><tr><th scope="col">用途</th><th scope="col">表示サイズ・比率</th><th scope="col">作り方</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">ホームのプラン写真</th><td>4:1、幅600px以下は2.7:1</td><td>横方向に余裕のある作例を選ぶ。タイトルは写真の下へ。</td></tr>
+            <tr><th scope="row">撮影プランの紹介写真</th><td>3:2</td><td>説明と写真を横並びにできる幅では並べ、スマホでは縦に並べる。</td></tr>
+            <tr><th scope="row">撮影詳細・ウェディングの先頭</th><td>16:9、スマホは5:4</td><td>作例1枚を先頭に。左右が狭い画面でも主役が切れないよう写真ごとに位置を確認する。</td></tr>
+            <tr><th scope="row">撮影詳細の追加写真</th><td>4:3、上限高480px</td><td>先頭に加え1〜2枚が目安。人物のアップと場の雰囲気など、別の情報が伝わる写真を組み合わせる。</td></tr>
+            <tr><th scope="row">ウェディングの章写真</th><td>横長は2:1、幅620px以下で4:3。縦のベール写真は4:5</td><td>章の内容に関係する作例を、本文の前に置く。</td></tr>
+            <tr><th scope="row">ギャラリー一覧</th><td>1:1、サムネイルの基準は600×600px</td><td><code>cover</code>で正方形へ。人物の顔・手元・余韻が残るよう、必要に応じて焦点を調整する。</td></tr>
+            <tr><th scope="row">ギャラリー拡大</th><td>表示枠は画面幅・高さの80%</td><td><code>contain</code>で原画像の比率を保つ。余白は白。メッセージと引用の拡大時は左右にも余白を取る。</td></tr>
+            <tr><th scope="row">撮影場所の地図</th><td>横幅100%、高さ190px</td><td>場所名と説明の下にGoogleマップを埋め込み、外部リンクを添える。別の場所の写真をそのロケ地の作例として載せない。</td></tr>
+          </tbody>
+        </table></div>
+        <p>新規画像の書き出し目安は、詳細の先頭が1600×900px、追加作例が960×720px、ギャラリーの一覧が600×600px。拡大用の写真は比率を保った別ファイルを使います。先頭写真を優先して読み込み、下の写真と地図は遅延読み込みします。画像の代替テキストには目に見える場面を書きます。ジャンル専用の作例がない場合は「撮影の雰囲気の参考写真」と明記します。</p>
+      </section>
+      <section id="gallery">
+        <h2>ギャラリーの文字と並び</h2>
+        <div class="gallery-shell gallery-example" aria-label="写真、文字、色を組み合わせたギャラリーの見本">
+          <div class="gallery-grid">
+            <div class="gallery-tile"><img src="./assets/hero-gallery/gallery-white-car-wedding.webp" alt="白い車の窓越しに笑う新郎新婦" loading="lazy"></div>
+            <div class="gallery-tile gallery-type">写真と<br>届いた言葉</div>
+            <div class="gallery-tile"><img src="./assets/hero-gallery/gallery-blue-newborn.webp" alt="青い花のそばで眠る赤ちゃん" loading="lazy"></div>
+            <div class="gallery-tile gallery-blank" aria-hidden="true"></div>
+            <div class="gallery-tile"><img src="./assets/hero-gallery/gallery-draft-mizuki-family.webp" alt="水城跡で微笑む家族" loading="lazy"></div>
+            <div class="gallery-tile gallery-logo gallery-logo-monochrome"><img src="./assets/qooga-wordmark.png" alt="クウガ写真研究所のロゴ" loading="lazy"></div>
+          </div>
+        </div>
+        <dl class="rules">
+          <div><dt>列と余白</dt><dd>幅700px以下では3列。701〜863pxは1列144px以上を目安に詰め、864px以上は6列。すべて正方形、隙間0で並べます。写真と文章をそれぞれ独立したタイルで見せます。</dd></div>
+          <div><dt>写真・文章・余白の並び</dt><dd>写真、全文メッセージ、短い引用、色面とロゴを混ぜます。先頭5枚には写真・文章・色面などの3種類が入るようにし、同じお客さまのメッセージと引用は同時に出しません。自動めくりには停止操作を付け、動きを減らす設定では停止します。</dd></div>
+          <div><dt>文字タイル</dt><dd>短い言葉は中央揃え・太さ700・行高1.15・字間 <code>.08em</code>。周囲に20%の余白を置き、地色と文字色のコントラストを保ちます。全文メッセージは別作品で開けるようにします。新しく文字を画像にする場合もNoto Sans JPを使い、文中の改行や段落を残します。画像になっている文章は代替テキストに入れます。</dd></div>
+          <div><dt>写真の文字情報</dt><dd>タイル上は写真を優先し、拡大時の下に <strong>撮影ジャンル ／ 撮影地</strong> の順で出します。分かっている項目だけ表示し、文字は <code>.875rem</code>、中央揃え。利用できる撮影プランへのリンクはその下です。</dd></div>
+          <div><dt>写真の選び方</dt><dd>人物の距離や明暗が違う写真を近くに置き、同じ構図ばかりが続かないようにします。色面は区切りに使い、押せる作品のように見せないようにします。</dd></div>
+        </dl>
+        <p><a href="https://qooga-photolab.jp/?view=gallery">本サイトでギャラリーを確認する ↗</a></p>
+      </section>
+      <section id="application">
+        <h2>ページ別の組み立て</h2>
+        <dl class="rules">
+          <div><dt>撮影詳細</dt><dd>撮影ジャンル名 → 主役の作例 → ページ内案内・紹介 → 追加写真 → 場所と許可 → 当日の準備 → 料金・納品 → 撮影相談の順。ご自宅や指定会場で撮るプランは、その場所での準備と許可を案内します。</dd></div>
+          <div><dt>撮影場所カード</dt><dd>ジャンルに合う場所を選び、種類ごとにグループにします。各カードは「場所名 → どんな写真に向くか・確認事項 → 地図 → Googleマップ」の順です。撮影許可などは条件が確認できた範囲で案内します。</dd></div>
+          <div><dt>撮影データバンク</dt><dd>平成風の情報サイトとして、MSゴシック系とDotGothic16、角の立ったレトロな部品を使用します。このページは公式サイトのスタイルを実物で確認するため、公式サイトと同じフォントとボタンを使います。</dd></div>
+          <div><dt>追加・更新するとき</dt><dd>本サイトの <code>typography.css</code>、<code>design-components.css</code>、<code>gallery.css</code> が見本の描画元です。部品の見た目を変える際は共通CSSを更新し、必要に応じてこのページの寸法と使い方も更新します。</dd></div>
+        </dl>
+      </section>
+    </main>
+  </div>
   <footer class="wrap"><a href="./">撮影データバンクに戻る</a></footer>
 </body>
 </html>
